@@ -16,6 +16,7 @@ My Homelab consists of a Dell OptiPlex 5060 SFF running Debian 13 Trixie that wa
 ## Services (Docker)
 
 - [Airtrail](./services/airtrail.md)
+- [Beszel](./services/beszel.md)
 - [Better File Search Website](./services/better-file-search-website.md)
 - [CA298 PizzaShop](./services/ca298-pizzashop.md)
 - [CA298 React Exam](./services/ca298-reactexam.md)

@@ -11,7 +11,7 @@ Hedgedoc is a self-hosted note-taking and collaborative writing platform that al
 ```yaml
 services:
   hedgedoc-database:
-    image: postgres:13.4-alpine
+    image: postgres:16-alpine
     hostname: hedgedoc-database
     container_name: hedgedoc-database
     environment:
@@ -19,7 +19,7 @@ services:
       - POSTGRES_PASSWORD=$POSTGRES_PASSWORD
       - POSTGRES_DB=hedgedoc
     volumes:
-      - database:/var/lib/postgresql/data
+      - database_v16:/var/lib/postgresql/data
     restart: unless-stopped
   hedgedoc:
     image: quay.io/hedgedoc/hedgedoc:latest
@@ -43,7 +43,7 @@ services:
     depends_on:
       - hedgedoc-database
 volumes:
-  database:
+  database_v16:
   uploads:
 ```
 

@@ -44,8 +44,8 @@ EXCLUDED_REPOS = {
     "pythonfiles",
     "rsa-checker",
     "shell-scripts",
-    "wisetek-scrape"
-
+    "wisetek-scrape",
+    "dell-optiplex-5060-macos-efi"
 }
 
 PRESERVED_MD_FILES = {
@@ -58,7 +58,7 @@ CUSTOM_FOLDER_RULES = [
         "folder": "college",
         "prefixes": ["ca", "csc"],
         "include": ["project-euler"],
-        "exclude": ["cablenetwork-website", "cat-bot"],
+        "exclude": ["cablenetwork-website", "cat-bot", "cablenetwork-docs"],
     },
     {
         "folder": "redbrick",
@@ -80,7 +80,7 @@ CUSTOM_FOLDER_RULES = [
     },
     {
         "folder": "unturned",
-        "include": ["cablenetwork-website", "testplugin", "uconomy-mysql-search", "unturned-permission-generator"],
+        "include": ["cablenetwork-website", "testplugin", "uconomy-mysql-search", "unturned-permission-generator", "cablenetwork-docs"],
     }
 ]
 
@@ -109,6 +109,24 @@ TITLE_REPLACEMENTS = {
     "MySQL MySQL": "MySQL",
     "Mps": "MPS",
     "mps": "MPS",
+    "Mpsgenerator": "MPS Generator",
+    "Ca116": "CA116",
+    "Ca117": "CA117",
+    "Ca170": "CA170",
+    "Ca216 Myshell": "CA216 MyShell",
+    "Ca218": "CA218",
+    "Ca268": "CA268",
+    "Ca269": "CA269",
+    "Csc1042": "CSC1042",
+    "Csc1046 Mybridge": "CSC1046 MyBridge",
+    "Csc1098": "CSC1098",
+    "Csc1101": "CSC1101",
+    "Csc1105": "CSC1105",
+    "Boxinatorterraria": "Boxinator Terraria",
+    "Technobladepainting": "Technoblade Painting",
+    "Tysyoyoredux144": "TysYoyoRedux144",
+    "Yoyomania": "YoyoMania",
+    "Testplugin": "TestPlugin",
 }
 
 

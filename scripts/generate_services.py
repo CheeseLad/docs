@@ -87,7 +87,8 @@ TITLE_REPLACEMENTS = {
     "DCUfotosoc": "DCU Fotosoc",
     "Database": "MySQL Database",
     "DCUclubsandsocs": "DCU Clubs & Socs",
-    "MySQL MySQL": "MySQL"
+    "MySQL MySQL": "MySQL",
+    "Mpsgenerator": "MPS Generator"
 }
 
 NOTES_REPLACEMENTS = {

@@ -20,6 +20,7 @@ This VPS is used to host various services and applications that I use on a daily
 - [DCU Fotosoc Website](./services/dcufotosoc-website.md)
 - [Legacy Leaderboards](./services/legacy-leaderboards.md)
 - [Listmonk](./services/listmonk.md)
+- [MPS Generator](./services/mpsgenerator.md)
 - [MySQL Database](./services/database.md)
 - [Plausible](./services/plausible.md)
 - [Portainer](./services/portainer.md)

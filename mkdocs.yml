@@ -9,6 +9,7 @@ nav:
   - Homelab Information: homelab/info.md
   - Service Information:
       - Airtrail: homelab/services/airtrail.md
+      - Beszel: homelab/services/beszel.md
       - Better File Search Website: homelab/services/better-file-search-website.md
       - CA298 PizzaShop: homelab/services/ca298-pizzashop.md
       - CA298 React Exam: homelab/services/ca298-reactexam.md
@@ -50,6 +51,7 @@ nav:
       - DCU Fotosoc Website: vps/services/dcufotosoc-website.md
       - Legacy Leaderboards: vps/services/legacy-leaderboards.md
       - Listmonk: vps/services/listmonk.md
+      - MPS Generator: vps/services/mpsgenerator.md
       - MySQL Database: vps/services/database.md
       - Plausible: vps/services/plausible.md
       - Portainer: vps/services/portainer.md
@@ -72,20 +74,22 @@ nav:
       - Portfolio: projects/portfolio.md
       - The Experiment: projects/the-experiment.md
   - College:
-      - Ca116: projects/college/ca116.md
-      - Ca117: projects/college/ca117.md
-      - Ca170: projects/college/ca170.md
-      - Ca216 Myshell: projects/college/ca216-myshell.md
-      - Ca218: projects/college/ca218.md
-      - Ca268: projects/college/ca268.md
-      - Ca269: projects/college/ca269.md
+      - CA116: projects/college/ca116.md
+      - CA117: projects/college/ca117.md
+      - CA170: projects/college/ca170.md
+      - CA216 MyShell: projects/college/ca216-myshell.md
+      - CA218: projects/college/ca218.md
+      - CA268: projects/college/ca268.md
+      - CA269: projects/college/ca269.md
       - CA298 Djangoexam: projects/college/ca298-djangoexam.md
       - CA298 PizzaShop: projects/college/ca298-pizzashop.md
       - CA298 React Exam: projects/college/ca298-reactexam.md
       - CA298 University System: projects/college/ca298-universitysystem.md
-      - Csc1042: projects/college/csc1042.md
-      - Csc1046 Mybridge: projects/college/csc1046-mybridge.md
-      - Csc1098 Assignments: projects/college/csc1098-assignments.md
+      - CSC1042 Labs: projects/college/csc1042-labs.md
+      - CSC1046 MyBridge: projects/college/csc1046-mybridge.md
+      - CSC1098 Assignments: projects/college/csc1098-assignments.md
+      - CSC1101 Assignment: projects/college/csc1101-assignment.md
+      - CSC1105 Labs: projects/college/csc1105-labs.md
       - Project Euler: projects/college/project-euler.md
   - Fotosoc:
       - Fotosoc: projects/fotosoc/fotosoc.md
@@ -99,13 +103,14 @@ nav:
       - Redbrick Webmaster Exam 2024: projects/redbrick/redbrick-webmaster-exam-2024.md
   - Terraria:
       - Boxinator: projects/terraria/boxinator.md
-      - Boxinatorterraria: projects/terraria/BoxinatorTerraria.md
-      - Technobladepainting: projects/terraria/technobladepainting.md
-      - Tysyoyoredux144: projects/terraria/TysYoyoRedux144.md
-      - Yoyomania: projects/terraria/YoyoMania.md
+      - Boxinator Terraria: projects/terraria/BoxinatorTerraria.md
+      - Technoblade Painting: projects/terraria/technobladepainting.md
+      - TysYoyoRedux144: projects/terraria/TysYoyoRedux144.md
+      - YoyoMania: projects/terraria/YoyoMania.md
   - Unturned:
+      - Cable Network Docs: projects/unturned/cablenetwork-docs.md
       - Cable Network Website: projects/unturned/cablenetwork-website.md
-      - Testplugin: projects/unturned/testplugin.md
+      - TestPlugin: projects/unturned/testplugin.md
       - Uconomy MySQL Search: projects/unturned/uconomy-mysql-search.md
       - Unturned Permission Generator: projects/unturned/unturned-permission-generator.md
 theme:

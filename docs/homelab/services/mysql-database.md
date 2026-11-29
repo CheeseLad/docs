@@ -11,7 +11,7 @@ MySQL Database is a popular open-source relational database management system th
 ```yaml
 services:
   mysql-database:
-    image: mysql:8.4.0
+    image: mysql:8
     hostname: mysql-database
     container_name: mysql-database
     restart: unless-stopped

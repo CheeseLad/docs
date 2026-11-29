@@ -22,20 +22,22 @@ This is a collection of various personal, college, and society projects that I h
 
 ## College
 
-- [Ca116](./college/ca116.md)
-- [Ca117](./college/ca117.md)
-- [Ca170](./college/ca170.md)
-- [Ca216 Myshell](./college/ca216-myshell.md)
-- [Ca218](./college/ca218.md)
-- [Ca268](./college/ca268.md)
-- [Ca269](./college/ca269.md)
+- [CA116](./college/ca116.md)
+- [CA117](./college/ca117.md)
+- [CA170](./college/ca170.md)
+- [CA216 MyShell](./college/ca216-myshell.md)
+- [CA218](./college/ca218.md)
+- [CA268](./college/ca268.md)
+- [CA269](./college/ca269.md)
 - [CA298 Djangoexam](./college/ca298-djangoexam.md)
 - [CA298 PizzaShop](./college/ca298-pizzashop.md)
 - [CA298 React Exam](./college/ca298-reactexam.md)
 - [CA298 University System](./college/ca298-universitysystem.md)
-- [Csc1042](./college/csc1042.md)
-- [Csc1046 Mybridge](./college/csc1046-mybridge.md)
-- [Csc1098 Assignments](./college/csc1098-assignments.md)
+- [CSC1042 Labs](./college/csc1042-labs.md)
+- [CSC1046 MyBridge](./college/csc1046-mybridge.md)
+- [CSC1098 Assignments](./college/csc1098-assignments.md)
+- [CSC1101 Assignment](./college/csc1101-assignment.md)
+- [CSC1105 Labs](./college/csc1105-labs.md)
 - [Project Euler](./college/project-euler.md)
 
 ## Fotosoc
@@ -57,14 +59,15 @@ This is a collection of various personal, college, and society projects that I h
 ## Terraria
 
 - [Boxinator](./terraria/boxinator.md)
-- [Boxinatorterraria](./terraria/BoxinatorTerraria.md)
-- [Technobladepainting](./terraria/technobladepainting.md)
-- [Tysyoyoredux144](./terraria/TysYoyoRedux144.md)
-- [Yoyomania](./terraria/YoyoMania.md)
+- [Boxinator Terraria](./terraria/BoxinatorTerraria.md)
+- [Technoblade Painting](./terraria/technobladepainting.md)
+- [TysYoyoRedux144](./terraria/TysYoyoRedux144.md)
+- [YoyoMania](./terraria/YoyoMania.md)
 
 ## Unturned
 
+- [Cable Network Docs](./unturned/cablenetwork-docs.md)
 - [Cable Network Website](./unturned/cablenetwork-website.md)
-- [Testplugin](./unturned/testplugin.md)
+- [TestPlugin](./unturned/testplugin.md)
 - [Uconomy MySQL Search](./unturned/uconomy-mysql-search.md)
 - [Unturned Permission Generator](./unturned/unturned-permission-generator.md)

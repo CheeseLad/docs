@@ -1,6 +1,6 @@
 # csc1042
 
-*[GitHub Repository Link](https://github.com/CheeseLad/csc1042)*
+*[GitHub Repository Link](https://github.com/CheeseLad/csc1042-labs)*
 
 CSC1042 - Computer Networks 2 Labs: CA Grade 100% 
 
