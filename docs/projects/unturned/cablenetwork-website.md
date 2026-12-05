@@ -29,4 +29,4 @@
 - Staff page that contains a list of staff, along with positions and contact information
 
 
-## Check it out here: [cablenetwork.xyz](https://www.cablenetwork.xyz)
+## Check it out here: [cablenetwork.online](https://cablenetwork.online/)
