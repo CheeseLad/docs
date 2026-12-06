@@ -14,8 +14,7 @@ nav:
       - CA298 PizzaShop: homelab/services/ca298-pizzashop.md
       - CA298 React Exam: homelab/services/ca298-reactexam.md
       - CA298 University System: homelab/services/ca298-universitysystem.md
-      - Cable Network Website Backend: homelab/services/cablenetwork-website-backend.md
-      - Cable Network Website Frontend: homelab/services/cablenetwork-website-frontend.md
+      - Cable Network Website: homelab/services/cablenetwork-website.md
       - Cloudflared: homelab/services/cloudflared.md
       - CollegeGuide: homelab/services/collegeguide.md
       - CSC1047 Practical: homelab/services/csc1047-practical.md
@@ -36,6 +35,8 @@ nav:
       - Pi Hole: homelab/services/pi-hole.md
       - Portainer: homelab/services/portainer.md
       - Radarr: homelab/services/radarr.md
+      - Redbrick Email Generator: homelab/services/redbrick-email-generator.md
+      - Renovate: homelab/services/renovate.md
       - Sonarr: homelab/services/sonarr.md
       - Speedtest Tracker: homelab/services/speedtest-tracker.md
       - The College View App: homelab/services/tcvapp.md

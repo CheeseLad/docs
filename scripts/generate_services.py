@@ -95,7 +95,7 @@ NOTES_REPLACEMENTS = {
     "[http://cheeselab:1313](http://cheeselab:1313) (Local Network Only)": "[https://collegeguide-blog.jakefarrell.ie](https://collegeguide-blog.jakefarrell.ie) (Publicly Accessible)",
     "[http://cheeselab:802](http://cheeselab:802) (Local Network Only)": "[https://panel.cablenetwork.xyz](https://panel.cablenetwork.xyz) (Publicly Accessible)",
     "http://cheeselab:9443": "https://cheeselab:9443",
-    "[http://cheeselab:6022](http://cheeselab:6022) (Local Network Only)": "[https://cablenetwork.jakefarrell.ie](https://cablenetwork.jakefarrell.ie) (Publicly Accessible)",
+    "[http://cheeselab:6022](http://cheeselab:6022) (Local Network Only)": "[https://cablenetwork.online](https://cablenetwork.online) (Publicly Accessible)",
     "[http://cheeselab:3020](http://cheeselab:3020) (Local Network Only)": "[https://dcumps.jakefarrell.ie](https://dcumps.jakefarrell.ie) (Publicly Accessible)",
     "[http://cheeselab:3021](http://cheeselab:3021) (Local Network Only)": "[https://pizzashop.jakefarrell.ie](https://pizzashop.jakefarrell.ie) (Publicly Accessible)",
     "[http://cheeselab:3003](http://cheeselab:3003) (Local Network Only)": "[https://status.jakefarrell.ie](https://status.jakefarrell.ie) (Publicly Accessible)",
